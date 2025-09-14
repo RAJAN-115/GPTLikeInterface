@@ -1,0 +1,79 @@
+/* Windows 11 blue dark theme with glassmorphism effect */
+
+body {
+    background-color: #0b1a2a; /* A very dark navy blue */
+    font-family: 'Segoe UI', sans-serif; /* A font similar to Windows */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #e2e8f0;
+}
+
+.chat-container {
+    display: grid;
+    grid-template-rows: 1fr 60px;
+    width: 100%;
+    max-width: 600px;
+    height: 90vh;
+    border-radius: 20px;
+
+    /* Glassmorphism properties */
+    background: rgba(11, 26, 42, 0.5);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+
+    overflow: hidden;
+}
+
+.chat-input-area {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(11, 26, 42, 0.7);
+}
+
+.chat-history {
+    display: grid;
+    gap: 1rem;
+    padding: 1rem;
+    overflow-y: auto;
+}
+
+.message-sent {
+    justify-self: end;
+    background-color: #0078d4; /* A bright, iconic Windows blue */
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px 20px 5px 20px;
+    max-width: 70%;
+}
+
+.message-received {
+    justify-self: start;
+    background-color: #2b3a4a; /* A slightly lighter navy blue */
+    color: #e2e8f0;
+    padding: 10px 15px;
+    border-radius: 20px 20px 20px 5px;
+    max-width: 70%;
+}
+
+.chat-input-area input {
+    border-radius: 20px;
+    border: none;
+    padding: 10px 15px;
+    font-size: 1rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.chat-input-area button {
+    border-radius: 20px;
+    border: none;
+    background-color: #0078d4;
+    color: white;
+    cursor: pointer;
+}
